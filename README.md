@@ -1,45 +1,23 @@
-# Cleaning Robots
+# This project has moved!
+You can now find it on [Codeberg](https://codeberg.org/Ilysen/CoQ-CleaningRobots).
 
-This is a Caves of Qud mod that adds a cleaner creature to the robots faction that spends time mopping up spills. For the full description, see the [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3077616001).
+### Hey hold on, what's the big deal?
+If you've followed my work before then this might come out of the blue! So here's some details about the whys.
+<details><summary>Short version</summary>I have ethical objections to generative AI. Because GitHub has continually pushed for its proliferation for a long time now and shows no signs of slowing down, I am taking down my work here and hosting it elsewhere.</details>
 
-Cleaning Robots is licensed under the [GNU General Public License v3](http://www.gnu.org/licenses/agpl.html), which can be found in full in [LICENSE.md](LICENSE.md).
+<details><summary>Long version (i.e. old woman yells at cloud)</summary>
+This might be the first time I've written a frustrated rantpost in quite a while. Hey, you clicked the dropdown, you have nobody to blame but yourself :P
 
-## Credits
+My reasons for moving off GitHub boil down to this:
+1. Generative AI is fundamentally built upon the industrial-scale theft, exploitation, and abuse of human creativity and labor.
+2. There is no ethical application of genAI, including at the level of an individual tool. This is because, as before, commercial models are constructed on mass theft. They cannot be divorced from this context because they would not exist without it. Small models running on one's rig also do not exist outside of this context unless they are built from the ground up to do so. (And, realistically, nobody is doing this.)
+3. The advent of genAI has caused heavy and demonstrable harm to modding spaces. Single-use, unmaintanable vibe-coded software can be created and distributed far faster than hand-coded software could hope to match, meaning that by volume it has inundated mod lists everywhere and choked out the art of hobbyist creators.
+4. GenAI carries a tremendous social and environmental cost. It funnels extraordinary amounts of wealth between the world's richest men in an incestuous cycle that produces enormous amounts of waste to be borne by all others. Every use of AI, no matter how small or individual, contributes to this. Every cent paid to Anthropic is a cent paid towards killing the world in the name of content.
+5. GitHub has been at the forefront of all of this for years and shows no signs of slowing down.
 
-This mod was almost entirely self-made, but **A Blessed Feline** from the Caves of Qud Discord server provided the sprite used for the cleaner. Thank you!
+Modding has become an increasingly upsetting activity in light of all of this. It is demoralizing to be unable to look through mod lists to see new things by cool people; it is demoralizing to have my spaces co-opted by folks whose modding career is measured in hours and who have neither any interest nor any intent of interacting with the artistic process in a meaningful way; it is demoralizing to be proud of my code work when so many view the act of creation as dumb labor to be automated away; it is demoralizing to be told that one of my primary creative outlets is not a legitimate form of expression; and, most saliently for here, it is demoralizing to push all of my work to a repository site that I don't even use most of the features of where I know it will be, by intentional design, shoveled into the mouth of AI models against my will and against the terms of the license.
 
-## Changelog
+I'm not under any illusions that migrating my stuff over to another hosting site will do anything to meaningfully stop the monolithic money-burning cults that are generative AI companies. I don't think that this magically makes my code immune to being scraped, either, as much as I wish it were true. But it does at least set me a little more at ease knowing that the code is on a website that is not so damn enthusiastic about it, and it makes me feel a little less like the one maniac who hates this crap when the whole rest of the world seems to have demonstrated a willingness to sacrifice any and all principles when given a shiny thing they like.
 
-### 9 December, 2024
-#### Version 1.1.1
-* Retooled the way that cleaners determine who is allowed to configure or deactivate them. Cleaners that are doing their own thing (villagers, Mechanimists, etc.) cannot be configured, and neither can cleaners that are hostile to you or following another creature. Any others will accept being configured or deactivated.
-* Deactivating a cleaner now causes everything in its inventory to drop onto the ground instead of being deleted outright. Can't say they weren't doing their job well, though.
-* Dormant cleaners now have gray highlights, to visually differentiate them from active cleaners.
-
-### 23 September, 2024
-#### Version 1.1
-* Updated to work with game version 2.0.207.101.
-* Updated the author listing and mod ID to use my current preferred name.
-* Added scrapped cleaners. 3 of them are guaranteed to appear in Golgotha, and they can be repaired into dormant cleaners. They're also guaranteed to be dropped on death by cleaners themselves.
-* Added dormant cleaners. You can get them through tinkering (use Psychometry or find a data disk) or by repairing a scrapped cleaner. Dormant cleaners can be deployed to create a neutral cleaner anywhere you want! It won't have any special allegiance to you, though.
-* Non-hostile cleaners can now be deactivated from their context menu to turn them into dormant cleaners. The reprogrammed cleaner in Grit Gate is an exception, for obvious reasons.
-* Cleaners no longer spawn lacquered.
-* Cleaners are now always neutral, regardless of your robot reputation. They'll still fight back if you attack them, or attack another robot near them.
-* Polished the description for cleaners.
-* (internal) Re-pathed all instances of `Ava` to `Ceres`.
-
-### 22 June, 2024
-#### Version 1.0.3
-* Updated to work with game version 2.0.207.72, which featured breaking API changes.
-* Fixed a bug where cleaners wouldn't mop up pure liquids, even if enabled to.
-
-### 6 June, 2024
-#### Version 1.0.2
-* Updated to work with the Spring Molting patch (2.0.207.63).
-
-### 14 November, 2023
-#### Version 1.0.1
-* The reprogrammed cleaner in Grit Gate will default to the "fearful" behavior during A Call to Arms.
-
-### 9 November, 2023
-* Initial release.
+This shit sucks, man!
+</details>
